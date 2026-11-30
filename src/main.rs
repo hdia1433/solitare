@@ -1,17 +1,10 @@
 #![allow(non_snake_case)]
 
-pub mod model;
-mod controller;
-pub mod view;
-mod errors;
+use bevy::prelude::*;
 
-use controller::Controller;
-use anyhow::{Ok, Result};
-
-fn main() -> Result<()>
+fn main()
 {
-    let mut app = Controller::new();
-    app.start()?;
-
-    Ok(())
+    App::new()
+        .add_plugins(DefaultPlugins)
+        .run();
 }
