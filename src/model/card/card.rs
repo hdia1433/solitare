@@ -1,6 +1,6 @@
 use super::ESuit;
 
-struct Card
+pub struct Card
 {
     suit: ESuit,
     value: u8,
