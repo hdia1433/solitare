@@ -1,9 +1,17 @@
 #![allow(non_snake_case)]
 
-mod model;
-mod view;
+pub mod model;
+mod controller;
+pub mod view;
+mod errors;
 
-fn main()
+use controller::Controller;
+use anyhow::{Ok, Result};
+
+fn main() -> Result<()>
 {
-    println!("Hello, world!");
+    let mut app = Controller::new();
+    app.start()?;
+
+    Ok(())
 }

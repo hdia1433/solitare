@@ -1,1 +1,1 @@
-mod terminalView;
+pub mod terminalView;

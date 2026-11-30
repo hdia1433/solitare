@@ -1,7 +1,9 @@
+#[derive(PartialEq)]
 pub enum ESuit
 {
     Heart,
     Diamond,
     Spade,
-    Club
+    Club,
+    Joker
 }
